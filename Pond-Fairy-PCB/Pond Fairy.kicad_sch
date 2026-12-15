@@ -3904,7 +3904,7 @@
 				)
 			)
 		)
-    (property "LCSC" "C17407" (at 223.52 134.62 0)
+    (property "LCSC" "C149504" (at 223.52 134.62 0)
       (effects (font (size 1.27 1.27)) (hide yes))
     )
     (property "MPN" "0805W8F1003T5E" (at 223.52 134.62 0)
