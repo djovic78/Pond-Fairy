@@ -1,0 +1,16 @@
+# KiCAD temporäre Dateien und Backups
+*-backups/
+*.lck
+*.bak
+*.bck
+*.autosave
+*~
+_autosave-*
+fp-info-cache
+*.zip
+production*/
+Production*/
+
+# Fertigungsdaten (optional auskommentieren, falls du Gerber-Files versionieren willst)
+# gerber/
+EOF
