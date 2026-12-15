@@ -10,6 +10,7 @@ fp-info-cache
 *.zip
 production*/
 Production*/
+fabrication-toolkit-options.json
 
 # Fertigungsdaten (optional auskommentieren, falls du Gerber-Files versionieren willst)
 # gerber/
